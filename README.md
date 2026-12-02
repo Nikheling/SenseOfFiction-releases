@@ -4,6 +4,8 @@ Aquí se publican **las versiones jugables** de *Sense of Fiction*, un juego 2D 
 
 ## Versiones
 
+**[v0.2.3 — más reciente](https://github.com/Nikheling/SenseOfFiction-releases/releases/tag/v0.2.3)** · Windows de 64 bits - unos 35 MB
+
 **[v0.0.1-dev — versión preliminar](https://github.com/Nikheling/SOF-releases/releases/tag/v0.0.1-dev)** · Windows de 64 bits - unos 35 MB
 
 Todas las versiones están en la sección [**Releases**](https://github.com/Nikheling/SOF-releases/releases).
@@ -36,7 +38,7 @@ Se guardan en tu carpeta de usuario: `%APPDATA%\Godot\app_userdata\Sense of Fict
 Cada versión publica en sus notas la huella **SHA-256** de su `.zip`. Para comprobarla en PowerShell:
 
 ```
-Get-FileHash .\SenseOfFiction-v0.0.1-dev-windows.zip -Algorithm SHA256
+Get-FileHash .\SenseOfFiction-v0.2.3-windows.zip -Algorithm SHA256
 ```
 
 ## Créditos
